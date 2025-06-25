@@ -1,5 +1,5 @@
 ## Juan Nunes
-Dev & Infrastructure Pro | Exploring CybersecurityBringing a builder's insight to digital defense. Passionate about automation, security, and scalable systems.
+Dev & Infrastructure | Exploring CybersecurityBringing a builder's insight to digital defense. Passionate about automation, security, and scalable systems.
 
 🔍 Current Focus
 
