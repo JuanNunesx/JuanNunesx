@@ -1,6 +1,6 @@
 # Juan Nunes
 
-Cloud infrastructure specialist and founder of [Rockwake](https://rockwake.com).
+Cloud infrastructure specialist at [Rockwake](https://rockwake.com).
 
 Rockwake runs the production side of SaaS products for small teams: deploys,
 domains and SSL, databases, backups, logs, monitoring, security and ongoing
