@@ -1,6 +1,7 @@
 # Juan Nunes
 
-Cloud infrastructure specialist at [Rockwake](https://rockwake.com).
+Reliability engineering for production SaaS at [Rockwake](https://rockwake.com):
+automation, monitoring, recovery and security.
 
 Rockwake runs the production side of SaaS products for small teams: deploys,
 domains and SSL, databases, backups, logs, monitoring, security and ongoing
